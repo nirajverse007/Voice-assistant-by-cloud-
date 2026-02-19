@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- General Settings -->
+    <PreferenceCategory
+        android:title="General"
+        app:iconSpaceReserved="false">
+
+        <EditTextPreference
+            android:key="wake_word"
+            android:title="Wake Word"
+            android:summary="hey sara"
+            android:defaultValue="hey sara"
+            android:dialogTitle="Set Wake Word"
+            android:dialogMessage="Type the phrase to activate Sara:"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="boot_start"
+            android:title="Start on Device Boot"
+            android:summary="Automatically start Sara when your phone boots"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+    <!-- Voice Settings -->
+    <PreferenceCategory
+        android:title="Voice"
+        app:iconSpaceReserved="false">
+
+        <SeekBarPreference
+            android:key="speech_rate"
+            android:title="Speech Rate"
+            android:summary="How fast Sara speaks"
+            android:defaultValue="10"
+            android:max="20"
+            app:min="5"
+            app:showSeekBarValue="false"
+            app:iconSpaceReserved="false" />
+
+        <SeekBarPreference
+            android:key="speech_pitch"
+            android:title="Speech Pitch"
+            android:summary="The pitch of Sara's voice"
+            android:defaultValue="10"
+            android:max="20"
+            app:min="5"
+            app:showSeekBarValue="false"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+    <!-- Safety Settings -->
+    <PreferenceCategory
+        android:title="Safety"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:key="confirm_calls"
+            android:title="Confirm Before Calling"
+            android:summary="Ask for confirmation before making phone calls"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="confirm_messages"
+            android:title="Confirm Before Sending Messages"
+            android:summary="Ask for confirmation before sending SMS or WhatsApp"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+    <!-- Information Services -->
+    <PreferenceCategory
+        android:title="Information"
+        app:iconSpaceReserved="false">
+
+        <EditTextPreference
+            android:key="weather_city"
+            android:title="Default Weather City"
+            android:summary="Delhi"
+            android:defaultValue="Delhi"
+            android:dialogTitle="Set Default City"
+            android:dialogMessage="Enter your city name for weather:"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sara Voice Assistant</string>
+
+    <!-- Status messages -->
+    <string name="status_idle">Say \"Hey Sara\" to start</string>
+    <string name="status_listening_wake">Listening for \"Hey Sara\"…</string>
+    <string name="status_listening_command">Listening…</string>
+    <string name="status_processing">Processing…</string>
+    <string name="status_speaking">Speaking…</string>
+
+    <!-- Notifications -->
+    <string name="notification_title">Sara Voice Assistant</string>
+    <string name="notification_text_active">Listening for \"Hey Sara\"</string>
+    <string name="notification_text_paused">Paused – tap to resume</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_resume">Resume</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <!-- Permissions -->
+    <string name="permission_rationale_title">Permissions Needed</string>
+    <string name="permission_rationale_message">Sara needs microphone access to hear your voice, contacts to make calls, and other permissions for full functionality.</string>
+
+    <!-- Settings labels -->
+    <string name="settings_title">Settings</string>
+    <string name="pref_wake_word_title">Wake Word</string>
+    <string name="pref_wake_word_summary">The phrase to activate Sara (default: hey sara)</string>
+    <string name="pref_speech_rate_title">Speech Rate</string>
+    <string name="pref_speech_pitch_title">Speech Pitch</string>
+    <string name="pref_language_title">Language</string>
+    <string name="pref_confirm_calls_title">Confirm Before Calling</string>
+    <string name="pref_confirm_calls_summary">Ask for confirmation before making calls</string>
+    <string name="pref_confirm_messages_title">Confirm Before Sending Messages</string>
+    <string name="pref_weather_city_title">Default Weather City</string>
+    <string name="pref_boot_start_title">Start on Boot</string>
+    <string name="pref_boot_start_summary">Automatically start Sara when device boots</string>
+
+    <!-- Help text -->
+    <string name="help_commands_title">Voice Commands</string>
+    <string name="empty_history">No commands yet. Say \"Hey Sara\" to start!</string>
+    <string name="clear_history">Clear History</string>
+</resources>

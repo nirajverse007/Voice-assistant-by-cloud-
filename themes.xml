@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base dark theme for Sara -->
+    <style name="Theme.SaraVoiceAssistant" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand colors -->
+        <item name="colorPrimary">@color/sara_purple</item>
+        <item name="colorPrimaryVariant">@color/sara_purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/sara_purple_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+
+        <!-- Toolbar -->
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Sara.AlertDialog</item>
+    </style>
+
+    <!-- Alert dialog style -->
+    <style name="ThemeOverlay.Sara.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:colorBackground">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+    </style>
+
+    <!-- Splash screen theme (shows while app loads) -->
+    <style name="Theme.SaraVoiceAssistant.Splash" parent="Theme.SaraVoiceAssistant">
+        <item name="android:windowBackground">@color/background_dark</item>
+    </style>
+
+</resources>
